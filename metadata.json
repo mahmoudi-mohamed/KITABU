@@ -1,0 +1,7 @@
+{
+  "name": "KITABU AI",
+  "description": "An AI-powered tutor application for students helping with homework, subjects, and life coaching.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
